@@ -1,0 +1,32 @@
+.gitignore.bak
+_ide_helper.php
+sftp.json
+# Local tooling, editor configs, and credentials
+.brud/
+.vscode/
+*.bak
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Dependencies & build/test output
+node_modules/
+vendor/
+test-results/
+coverage/
+dist/
+build/
+*.log
+
+# TypeScript / bundler metadata
+*.ts
+*.d.ts
+tsconfig.json
+jsconfig.json
+rollup.config.*
+package-lock.json
+composer.lock
+
+# Generated / temp artifacts
+*.tmp

@@ -1,0 +1,16 @@
+{
+  "100": {
+    "name": "Auto-close picker after select",
+    "values": {
+      "0": {
+        "name": "Off",
+        "description": "Keep the declaration picker open after selecting a card"
+      },
+      "1": {
+        "name": "On",
+        "description": "Automatically close the declaration picker after selecting a card"
+      }
+    },
+    "default": 1
+  }
+}

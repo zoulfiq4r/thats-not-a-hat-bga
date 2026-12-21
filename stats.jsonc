@@ -1,0 +1,40 @@
+{
+    "table": {},
+    "player": {
+        "games_played": {
+            "id": 10,
+            "name": "Games played",
+            "type": "int"
+        },
+        "games_won": {
+            "id": 11,
+            "name": "Games won",
+            "type": "int"
+        },
+        "penalties_received": {
+            "id": 12,
+            "name": "Penalties received",
+            "type": "int"
+        },
+        "challenges_won": {
+            "id": 13,
+            "name": "Challenges won",
+            "type": "int"
+        },
+        "challenges_lost": {
+            "id": 14,
+            "name": "Challenges lost",
+            "type": "int"
+        },
+        "cards_passed": {
+            "id": 15,
+            "name": "Cards passed",
+            "type": "int"
+        },
+        "perfect_games": {
+            "id": 16,
+            "name": "Perfect games (0 penalties)",
+            "type": "int"
+        }
+    }
+}

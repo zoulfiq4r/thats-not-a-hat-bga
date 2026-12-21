@@ -1,0 +1,21 @@
+{
+  "101": {
+    "name": "Pass direction indicator",
+    "values": {
+      "0": {
+        "name": "Always",
+        "description": "Always show the pass direction arrow"
+      },
+      "1": {
+        "name": "Beginner only",
+        "description": "Show pass direction arrow only in beginner games",
+        "nobeginner": true
+      },
+      "2": {
+        "name": "Never",
+        "description": "Never show the pass direction arrow"
+      }
+    },
+    "default": 0
+  }
+}

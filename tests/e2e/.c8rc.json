@@ -1,0 +1,20 @@
+{
+  "all": true,
+  "include": [
+    "tests/e2e/**/*.mjs",
+    "modules/js/**/*.js"
+  ],
+  "exclude": [
+    "tests/e2e/features/**",
+    "tests/e2e/fixtures/**",
+    "playwright.config.mjs",
+    "cucumber.cjs"
+  ],
+  "extension": [
+    ".js",
+    ".mjs"
+  ],
+  "reporter": [
+    "text"
+  ]
+}
