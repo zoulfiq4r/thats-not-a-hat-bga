@@ -1,8 +1,9 @@
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![BGA](https://img.shields.io/badge/Board_Game_Arena-Studio-blue?style=flat)
 ![Tests](https://img.shields.io/badge/Tests-70%20automated-brightgreen?style=flat)
+![Playwright](https://img.shields.io/badge/E2E-Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
+![BDD](https://img.shields.io/badge/BDD-Gherkin-43B02A?style=flat&logo=cucumber&logoColor=white)
 ![License](https://img.shields.io/badge/License-Other-lightgrey?style=flat)
-
 # That's Not a Hat — Board Game Arena
 
 State-driven Board Game Arena (BGA) adaptation of *That's Not a Hat* (48-card deck, 44 object types), built as a Master 1 Software and System Engineering project. Beyond playable multiplayer mechanics, the codebase emphasizes explicit turn states, hidden-information visibility rules, structured action tracing (`[TNH_LOG]`), and layered verification across PHP, BDD, and browser harnesses.
