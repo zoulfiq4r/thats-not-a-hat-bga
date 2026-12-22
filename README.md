@@ -8,6 +8,8 @@
 
 State-driven Board Game Arena (BGA) adaptation of *That's Not a Hat* (48-card deck, 44 object types), built as a Master 1 Software and System Engineering project. Beyond playable multiplayer mechanics, the codebase emphasizes explicit turn states, hidden-information visibility rules, structured action tracing (`[TNH_LOG]`), and layered verification across PHP, BDD, and browser harnesses.
 
+**Team contribution:** This three-person project was developed collaboratively. We shared and rotated work across game rules and state transitions, the client, and tests rather than assigning fixed ownership by component.
+
 ## Preview
 
 | Table & Card Visibility | Gift Declaration & Search |
@@ -91,5 +93,5 @@ Negative and boundary cases covered include wrong-player or invalid-location act
 
 ## Credits
 
-- **Authors:** Zoulficar Kanso and two colleagues (supervised by Prof. Jean-François Couchot).
+- **Team:** Three contributors, supervised by Prof. Jean-François Couchot.
 - **Manifest attribution:** `SSE - Marie et Louis Pasteur Univ` (`gameinfos.jsonc`).
